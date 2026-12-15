@@ -1,21 +1,28 @@
-# One Line, Real Pain: Deploying on a Friday
+# Missed the 9 AM Call? Best One-Line Excuse Wins
 
-![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)
-![Python](https://img.shields.io/badge/python-3.x-green)
-![License](https://img.shields.io/badge/license-MIT-lightgrey)
+[![make.fun](https://make.fun/badge/u-anhtan7d123-one-line-real-pain-deploying-on-a-friday-437e15b5.svg)](https://make.fun/c/u-anhtan7d123-one-line-real-pain-deploying-on-a-friday-437e15b5)
+[![rank](https://make.fun/badge/u-anhtan7d123-one-line-real-pain-deploying-on-a-friday-437e15b5/samidyt/u-anhtan7d123-one-line-real-pain-deploying-on-a-friday-437e15b5-makefun/rank.svg)](https://make.fun/c/u-anhtan7d123-one-line-real-pain-deploying-on-a-friday-437e15b5)
+[![reward](https://make.fun/badge/u-anhtan7d123-one-line-real-pain-deploying-on-a-friday-437e15b5/samidyt/u-anhtan7d123-one-line-real-pain-deploying-on-a-friday-437e15b5-makefun/reward.svg)](https://make.fun/c/u-anhtan7d123-one-line-real-pain-deploying-on-a-friday-437e15b5)
 
-Entry for the make.fun bounty
-[One Line, Real Pain: Deploying on a Friday](https://make.fun/bounty/u-anhtan7d123-one-line-real-pain-deploying-on-a-friday-437e15b5):
-one original funny line (≤140 characters) about deploying code on a Friday,
-judged on humor first, then originality.
+An entry for [Missed the 9 AM Call? Best One-Line Excuse Wins](https://make.fun/bounty/u-anhtan7d123-one-line-real-pain-deploying-on-a-friday-437e15b5) on make.fun.
 
-## Run
+## What it does
 
-```bash
+`main.py` writes one short excuse for missing a 9 AM call to
+`/output/entry.txt`:
+
+> Sorry I missed 9 AM: I was punctual in the wrong meeting and only realized at 'welcome to onboarding'.
+
+The excuse dodges the worn alarm-clock and traffic lines: the sender was
+on time, just confidently in the wrong meeting, and the onboarding reveal
+lands the punch at the end of the line.
+
+## Run it
+
+```sh
 python3 main.py
-# writes entry.txt to $MAKEFUN_OUTPUT_DIR, /output, or ./output
 ```
 
-## The line
-
-> I deployed Friday at 4:59 and left prod unsupervised all weekend, like a toddler with a permanent marker in a white-walled rental.
+The entry is written to `/output/entry.txt` (or
+`$MAKEFUN_OUTPUT_DIR/entry.txt` when set). The gate requires 1–120 UTF-8
+characters; this entry is 102 characters.
